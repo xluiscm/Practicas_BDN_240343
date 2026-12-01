@@ -1,0 +1,12 @@
+{
+ "schema_version":1,"diagram_type":"timeline",
+ "meta":{"title":"Mi recorrido · NEXT UTXJ 2026","subtitle":"Participación declarada; el viernes distingue presencia de asistencia individual.","output":"CongresoNEXT26/archify/congreso.timeline.html","evidence":"observed","timezone":"America/Mexico_City","locale":"es","quality_profile":"showcase"},
+ "lanes":[{"id":"recorrido","label":"Mi recorrido"}],
+ "events":[
+ {"id":"lunes","at":"2026-11-23T09:00:00-06:00","title":"Lunes · jornada virtual","detail":"Ocho conferencias virtuales confirmadas.","lane":"recorrido"},
+ {"id":"martes","at":"2026-11-24T09:00:00-06:00","title":"Martes · conferencia magistral","detail":"Que nadie robe tu sonrisa, Paco de las empanadas.","lane":"recorrido"},
+ {"id":"miercoles","at":"2026-11-25T09:00:00-06:00","title":"Miércoles · Centro Cultural","detail":"Seis conferencias presenciales confirmadas.","lane":"recorrido"},
+ {"id":"jueves","at":"2026-11-26T08:00:00-06:00","title":"Jueves · taller de prompts","detail":"Primera sesión de Ingeniería de Prompts y LLMs con Python.","lane":"recorrido"},
+ {"id":"viernes","at":"2026-11-27T09:00:00-06:00","title":"Viernes · proyecto PEI","detail":"Presentación con Taltech; conferencias individuales por confirmar.","lane":"recorrido"}
+ ]
+}
