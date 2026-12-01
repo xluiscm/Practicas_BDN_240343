@@ -17,6 +17,10 @@
 
 En ambos diccionarios puedes navegar el diagrama ER y consultar tablas y campos. El de Práctica 04 también permite cargar otro archivo `.sql` con **Seleccionar respaldo SQL**; se analiza localmente en el navegador y no se envía a un servidor. Su respaldo de referencia documenta 27 tablas, 225 campos y 33 claves foráneas.
 
+## Congreso NEXT UTXJ 2026
+
+**[Abrir la línea de tiempo interactiva del congreso](CongresoNEXT26/archify/congreso-detallado.timeline.html)**
+
 ## Ponderación y estado
 
 | ID | Práctica | Nombre | Ponderación | Estado | Material |
