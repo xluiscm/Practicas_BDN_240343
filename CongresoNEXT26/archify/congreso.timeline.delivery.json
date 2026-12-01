@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "6e6f3e22-4beb-47dd-b193-58f2321236ef",
+  "status": "current",
+  "command": "deliver",
+  "type": "timeline",
+  "input": "C:\\Users\\xidon\\Documents\\BDN\\Practicas_BDN_240343\\CongresoNEXT26\\archify\\congreso.timeline.json",
+  "output": "C:\\Users\\xidon\\Documents\\BDN\\Practicas_BDN_240343\\CongresoNEXT26\\archify\\congreso.timeline.html",
+  "specification": {
+    "sha256": "b81956b683eb78a3e1ac0abe3d04ddf0d39ba9b8d2c355de5d7fbf6489afcf96",
+    "bytes": 1284
+  },
+  "artifact": {
+    "sha256": "cf67f63fcace881c325b75a4c35b2f8a7e7b6a6a08d006f1ae8f42708cbdb00e",
+    "bytes": 830360
+  }
+}
