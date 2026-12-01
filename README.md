@@ -19,7 +19,7 @@ En ambos diccionarios puedes navegar el diagrama ER y consultar tablas y campos.
 
 ## Congreso NEXT UTXJ 2026
 
-**[Abrir la línea de tiempo interactiva del congreso](CongresoNEXT26/archify/congreso-detallado.timeline.html)**
+**[Abrir la línea de tiempo interactiva del congreso](https://xluiscm.github.io/Practicas_BDN_240343/congreso/#recorrido)**
 
 ## Ponderación y estado
 
