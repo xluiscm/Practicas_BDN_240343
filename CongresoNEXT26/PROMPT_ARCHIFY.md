@@ -25,3 +25,13 @@ Diseño: azul profundo y turquesa; cinco hitos para evitar presentar la programa
 El usuario solicitó un rediseño integral de UI/UX con dos temas: Arctic Technology y Midnight Technology; paletas concretas en azul petróleo, turquesa, azul eléctrico y neutros; colores por categoría; tokens CSS; diseño adaptable; navegación y contraste; pruebas en seis resoluciones; conservación de evidencias, contenido y resultado original de Archify; documentación del sistema y un commit. Las especificaciones detalladas figuran en el mensaje de solicitud de la conversación. Esta entrada es un resumen, no una transcripción íntegra.
 
 Se adaptó la interfaz complementaria; el HTML generado por Archify se conservó sin modificar y mantiene sus propios controles y tema. La preferencia del tema no se sincroniza entre ambos. Las decisiones y paletas se describen en `DESIGN_SYSTEM.md`.
+
+## Actualización de la línea de tiempo detallada
+
+Se incorporaron las 26 actividades existentes en la bitácora, respetando sus fechas, horas y estados. El resumen original de cinco hitos se conservó. Comando ejecutado:
+
+```sh
+node .agents/skills/archify/bin/archify.mjs finalize timeline CongresoNEXT26/archify/congreso-detallado.timeline.json CongresoNEXT26/archify/congreso-detallado.timeline.html --quality standard --out-dir CongresoNEXT26/archify/revision-detallada --json
+```
+
+Resultado: aprobaron validate, deliver, check y browser-check. La revisión visual no se solicitó en el recibo automático.

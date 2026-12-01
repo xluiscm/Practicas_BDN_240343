@@ -37,3 +37,7 @@ La galería oficial de fotografías de la UTXJ está en https://www.facebook.com
 La sección del Proyecto Integrador incluye `assets/video/PEI_Taltech_2026_V3_4K.mp4`, copia sin modificar del video de Taltech, de 3840 × 2160 píxeles y aproximadamente 2:14 de duración. Se carga al solicitar la reproducción. La copia pesa alrededor de 64 MB; debe tenerse en cuenta al publicar o clonar el repositorio.
 
 Los materiales del taller se encuentran en `documentos/taller/`. La presentación de la sesión 1 respalda los temas y el ejemplo de reporte de calificaciones de la sección de aprendizaje. La presentación de la sesión 2 se incluye como referencia y no acredita asistencia.
+
+## Línea de tiempo detallada
+
+El acceso principal abre `archify/congreso-detallado.timeline.html`, generado por Archify a partir de `congreso-detallado.timeline.json` con las 26 actividades y sus horas. El viernes distingue el proyecto PEI confirmado de la programación pendiente de confirmación individual. El resumen anterior de cinco días permanece en `congreso.timeline.html`.
