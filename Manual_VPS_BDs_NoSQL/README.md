@@ -13,6 +13,12 @@ Proyecto de despliegue y administración de bases de datos en un VPS Debian medi
 - PostgreSQL
 - pgAdmin
 
+
+## Links
+- Mongo Express	https://peiutxj.tech/express/db/ecommerce/	
+- pgAdmin	https://peiutxj.tech/pgadmin/	
+- GraphQL	https://peiutxj.tech/graphql	
+
 ## Estructura
 - docker-compose.yml: configuración de servicios.
 - .env.example: ejemplo de variables de entorno.
