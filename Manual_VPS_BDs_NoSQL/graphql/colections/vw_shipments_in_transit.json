@@ -1,0 +1,49 @@
+[{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5252"
+	},
+	"order_id": 1001,
+	"tracking_number": "TRK1001",
+	"carrier": "DHL",
+	"status": "en_transito",
+	"events": [
+		{
+			"timestamp": {
+				"$date": "2026-11-20T21:34:57.298Z"
+			},
+			"location": "Puebla",
+			"description": "En camino"
+		}
+	]
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5255"
+	},
+	"order_id": 1004,
+	"tracking_number": "TRK1004",
+	"carrier": "DHL",
+	"status": "en_transito",
+	"events": []
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5257"
+	},
+	"order_id": 1006,
+	"tracking_number": "TRK1006",
+	"carrier": "FedEx",
+	"status": "en_transito",
+	"events": []
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e525a"
+	},
+	"order_id": 1009,
+	"tracking_number": "TRK1009",
+	"carrier": "UPS",
+	"status": "en_transito",
+	"events": []
+}]
+

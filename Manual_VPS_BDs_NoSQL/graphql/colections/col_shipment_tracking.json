@@ -1,0 +1,117 @@
+[{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5252"
+	},
+	"order_id": 1001,
+	"tracking_number": "TRK1001",
+	"carrier": "DHL",
+	"status": "en_transito",
+	"events": [
+		{
+			"timestamp": {
+				"$date": "2026-11-20T21:34:57.298Z"
+			},
+			"location": "Puebla",
+			"description": "En camino"
+		}
+	]
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5253"
+	},
+	"order_id": 1002,
+	"tracking_number": "TRK1002",
+	"carrier": "FedEx",
+	"status": "entregado",
+	"events": [
+		{
+			"timestamp": {
+				"$date": "2026-11-20T21:34:57.298Z"
+			},
+			"location": "CDMX",
+			"description": "Entregado"
+		}
+	]
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5254"
+	},
+	"order_id": 1003,
+	"tracking_number": "TRK1003",
+	"carrier": "Estafeta",
+	"status": "preparando",
+	"events": []
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5255"
+	},
+	"order_id": 1004,
+	"tracking_number": "TRK1004",
+	"carrier": "DHL",
+	"status": "en_transito",
+	"events": []
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5256"
+	},
+	"order_id": 1005,
+	"tracking_number": "TRK1005",
+	"carrier": "UPS",
+	"status": "cancelado",
+	"events": []
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5257"
+	},
+	"order_id": 1006,
+	"tracking_number": "TRK1006",
+	"carrier": "FedEx",
+	"status": "en_transito",
+	"events": []
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5258"
+	},
+	"order_id": 1007,
+	"tracking_number": "TRK1007",
+	"carrier": "DHL",
+	"status": "entregado",
+	"events": []
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5259"
+	},
+	"order_id": 1008,
+	"tracking_number": "TRK1008",
+	"carrier": "Estafeta",
+	"status": "preparando",
+	"events": []
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e525a"
+	},
+	"order_id": 1009,
+	"tracking_number": "TRK1009",
+	"carrier": "UPS",
+	"status": "en_transito",
+	"events": []
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e525b"
+	},
+	"order_id": 1010,
+	"tracking_number": "TRK1010",
+	"carrier": "DHL",
+	"status": "entregado",
+	"events": []
+}]
+

@@ -1,0 +1,17 @@
+[{
+	"_id": {
+		"$oid": "6b00f882d120b8cec74beec9"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T01:48:50.312Z"
+	},
+	"operacion": "DELETE",
+	"usuario": "buyer1",
+	"rol": "buyer",
+	"ip": "192.168.1.100",
+	"coleccion": "col_products_reviews",
+	"documento": "99",
+	"descripcion": "Intento de eliminación no autorizado",
+	"estado": "denegado"
+}]
+

@@ -1,0 +1,208 @@
+[{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5248"
+	},
+	"product_id": 100,
+	"user_id": 1,
+	"rating": 5,
+	"comment": "Excelente producto, llegó rápido",
+	"images": [],
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.295Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5249"
+	},
+	"product_id": 100,
+	"user_id": 2,
+	"rating": 4,
+	"comment": "Muy bueno, aunque tardó",
+	"images": [],
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.295Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e524a"
+	},
+	"product_id": 101,
+	"user_id": 3,
+	"rating": 5,
+	"comment": "Recomendado",
+	"images": [],
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.295Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e524b"
+	},
+	"product_id": 102,
+	"user_id": 4,
+	"rating": 3,
+	"comment": "Regular",
+	"images": [],
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.295Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e524c"
+	},
+	"product_id": 103,
+	"user_id": 5,
+	"rating": 4,
+	"comment": "Buena calidad",
+	"images": [],
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.295Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e524d"
+	},
+	"product_id": 104,
+	"user_id": 6,
+	"rating": 5,
+	"comment": "Perfecto",
+	"images": [],
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.295Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e524e"
+	},
+	"product_id": 105,
+	"user_id": 7,
+	"rating": 2,
+	"comment": "No me gustó",
+	"images": [],
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.295Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e524f"
+	},
+	"product_id": 106,
+	"user_id": 8,
+	"rating": 4,
+	"comment": "Cumple lo prometido",
+	"images": [],
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.295Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5250"
+	},
+	"product_id": 107,
+	"user_id": 9,
+	"rating": 5,
+	"comment": "Increíble",
+	"images": [],
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.295Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5251"
+	},
+	"product_id": 108,
+	"user_id": 10,
+	"rating": 4,
+	"comment": "Volvería a comprar",
+	"images": [],
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.295Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00f9a44c81605ddfa4adfc"
+	},
+	"product_id": 7,
+	"user_id": 3,
+	"seller_id": 2,
+	"rating": 5,
+	"comment": "Recomendado",
+	"created_at": {
+		"$date": "2026-11-21T01:53:40.578Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00fc410f1e34d4a4673d5e"
+	},
+	"product_id": 900,
+	"user_id": 4,
+	"seller_id": 1,
+	"rating": 4,
+	"comment": "Prueba de permisos seller1",
+	"created_at": {
+		"$date": "2026-11-21T02:04:49.309Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00fcd5f7e935598728f842"
+	},
+	"product_id": 900,
+	"user_id": 4,
+	"seller_id": 1,
+	"rating": 4,
+	"comment": "Prueba de permisos seller1",
+	"created_at": {
+		"$date": "2026-11-21T02:07:17.002Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0129d1bb640c7ca825d628"
+	},
+	"product_id": 901,
+	"user_id": 3,
+	"seller_id": 2,
+	"rating": 5,
+	"comment": "Reseña de prueba GraphQL",
+	"created_at": {
+		"$date": "2026-11-21T05:19:13.385Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b012c9e5b1a685510f0427e"
+	},
+	"product_id": 9901,
+	"user_id": 4,
+	"seller_id": 1,
+	"rating": 4,
+	"comment": "Prueba de insercion autorizada seller1",
+	"created_at": {
+		"$date": "2026-11-21T05:31:10.063Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b01cfebfcb5932dfaa3ce3c"
+	},
+	"product_id": 7,
+	"user_id": 1,
+	"rating": 5,
+	"comment": "Segunda prueba UPDATE indicador 47",
+	"created_at": {
+		"$date": "2026-11-21T17:07:55.694Z"
+	}
+}]
+

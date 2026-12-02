@@ -1,0 +1,658 @@
+[{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e525c"
+	},
+	"action": "INSERT",
+	"collection": "col_users_adress",
+	"timestamp": {
+		"$date": "2026-11-20T21:34:57.301Z"
+	},
+	"user": "rol_admin",
+	"details": {
+		"note": "Seed inicial"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e525d"
+	},
+	"action": "INSERT",
+	"collection": "col_products_reviews",
+	"timestamp": {
+		"$date": "2026-11-20T21:34:57.301Z"
+	},
+	"user": "rol_buyer",
+	"details": {
+		"note": "Seed inicial"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e525e"
+	},
+	"action": "INSERT",
+	"collection": "col_shipment_tracking",
+	"timestamp": {
+		"$date": "2026-11-20T21:34:57.301Z"
+	},
+	"user": "rol_seller",
+	"details": {
+		"note": "Seed inicial"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e525f"
+	},
+	"action": "QUERY",
+	"collection": "col_products_reviews",
+	"timestamp": {
+		"$date": "2026-11-20T21:34:57.301Z"
+	},
+	"user": "rol_common",
+	"details": {
+		"note": "Consulta pública"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5260"
+	},
+	"action": "UPDATE",
+	"collection": "col_shipment_tracking",
+	"timestamp": {
+		"$date": "2026-11-20T21:34:57.301Z"
+	},
+	"user": "rol_support",
+	"details": {
+		"note": "Actualización de estado"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5261"
+	},
+	"action": "INSERT",
+	"collection": "col_logs",
+	"timestamp": {
+		"$date": "2026-11-20T21:34:57.301Z"
+	},
+	"user": "rol_support",
+	"details": {
+		"note": "Log creado"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5262"
+	},
+	"action": "DELETE",
+	"collection": "col_users_adress",
+	"timestamp": {
+		"$date": "2026-11-20T21:34:57.301Z"
+	},
+	"user": "rol_admin",
+	"details": {
+		"note": "Limpieza"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5263"
+	},
+	"action": "QUERY",
+	"collection": "col_logs",
+	"timestamp": {
+		"$date": "2026-11-20T21:34:57.301Z"
+	},
+	"user": "rol_admin",
+	"details": {
+		"note": "Auditoría"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5264"
+	},
+	"action": "INSERT",
+	"collection": "col_products_reviews",
+	"timestamp": {
+		"$date": "2026-11-20T21:34:57.301Z"
+	},
+	"user": "rol_seller",
+	"details": {
+		"note": "Reseña de vendedor"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5265"
+	},
+	"action": "UPDATE",
+	"collection": "col_users_adress",
+	"timestamp": {
+		"$date": "2026-11-20T21:34:57.301Z"
+	},
+	"user": "rol_support",
+	"details": {
+		"note": "Corrección de dirección"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00db044c81605ddfa4adfb"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-20T23:43:00.957Z"
+	},
+	"operacion": "CREATE",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "graphql",
+	"coleccion": "col_products_reviews",
+	"documento": "6b00db044c81605ddfa4adfa",
+	"descripcion": "Reseña creada vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"product_id": 999,
+		"user_id": 1,
+		"seller_id": 1,
+		"rating": 5,
+		"comment": "Prueba GraphQL VPS",
+		"created_at": {
+			"$date": "2026-11-20T23:43:00.952Z"
+		},
+		"_id": {
+			"$oid": "6b00db044c81605ddfa4adfa"
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00f882d120b8cec74beec9"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T01:48:50.312Z"
+	},
+	"operacion": "DELETE",
+	"usuario": "buyer1",
+	"rol": "buyer",
+	"ip": "192.168.1.100",
+	"coleccion": "col_products_reviews",
+	"documento": "99",
+	"descripcion": "Intento de eliminación no autorizado",
+	"estado": "denegado"
+},
+{
+	"_id": {
+		"$oid": "6b00f9a44c81605ddfa4adfd"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T01:53:40.58Z"
+	},
+	"operacion": "CREATE",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "graphql",
+	"coleccion": "col_products_reviews",
+	"documento": "6b00f9a44c81605ddfa4adfc",
+	"descripcion": "Reseña creada vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"product_id": 7,
+		"user_id": 3,
+		"seller_id": 2,
+		"rating": 5,
+		"comment": "Recomendado",
+		"created_at": {
+			"$date": "2026-11-21T01:53:40.578Z"
+		},
+		"_id": {
+			"$oid": "6b00f9a44c81605ddfa4adfc"
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0129d1bb640c7ca825d629"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T05:19:13.389Z"
+	},
+	"operacion": "CREATE",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "graphql",
+	"coleccion": "col_products_reviews",
+	"documento": "6b0129d1bb640c7ca825d628",
+	"descripcion": "Reseña creada vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"product_id": 901,
+		"user_id": 3,
+		"seller_id": 2,
+		"rating": 5,
+		"comment": "Reseña de prueba GraphQL",
+		"created_at": {
+			"$date": "2026-11-21T05:19:13.385Z"
+		},
+		"_id": {
+			"$oid": "6b0129d1bb640c7ca825d628"
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b01cfebfcb5932dfaa3ce3d"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T17:07:55.739Z"
+	},
+	"operacion": "CREATE",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "graphql",
+	"coleccion": "col_products_reviews",
+	"documento": "6b01cfebfcb5932dfaa3ce3c",
+	"descripcion": "Reseña creada vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"product_id": 7,
+		"user_id": 1,
+		"rating": 5,
+		"comment": "Prueba CREATE remota indicador 43",
+		"created_at": {
+			"$date": "2026-11-21T17:07:55.694Z"
+		},
+		"_id": {
+			"$oid": "6b01cfebfcb5932dfaa3ce3c"
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b01d343c148b5108a804b06"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T17:22:11.793Z"
+	},
+	"operacion": "UPDATE",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "172.16.4.1",
+	"coleccion": "col_products_reviews",
+	"documento": "6b01cfebfcb5932dfaa3ce3c",
+	"descripcion": "Reseña UPDATE vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": {
+		"_id": {
+			"$oid": "6b01cfebfcb5932dfaa3ce3c"
+		},
+		"product_id": 7,
+		"user_id": 1,
+		"rating": 5,
+		"comment": "Prueba UPDATE autorizada por seller1",
+		"created_at": {
+			"$date": "2026-11-21T17:07:55.694Z"
+		}
+	},
+	"datos_despues": {
+		"_id": {
+			"$oid": "6b01cfebfcb5932dfaa3ce3c"
+		},
+		"product_id": 7,
+		"user_id": 1,
+		"rating": 5,
+		"comment": "Prueba UPDATE auditada vía GraphQL indicador 47",
+		"created_at": {
+			"$date": "2026-11-21T17:07:55.694Z"
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b01dc05c148b5108a804b07"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T17:59:33.721Z"
+	},
+	"operacion": "UPDATE",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "172.16.4.1",
+	"coleccion": "col_products_reviews",
+	"documento": "6b01cfebfcb5932dfaa3ce3c",
+	"descripcion": "Reseña UPDATE vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": {
+		"_id": {
+			"$oid": "6b01cfebfcb5932dfaa3ce3c"
+		},
+		"product_id": 7,
+		"user_id": 1,
+		"rating": 5,
+		"comment": "Prueba UPDATE auditada vía GraphQL indicador 47",
+		"created_at": {
+			"$date": "2026-11-21T17:07:55.694Z"
+		}
+	},
+	"datos_despues": {
+		"_id": {
+			"$oid": "6b01cfebfcb5932dfaa3ce3c"
+		},
+		"product_id": 7,
+		"user_id": 1,
+		"rating": 5,
+		"comment": "Prueba UPDATE auditada vía GraphQL indicador 47",
+		"created_at": {
+			"$date": "2026-11-21T17:07:55.694Z"
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b01dcfa07a328d2a1b78462"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T18:03:38.199Z"
+	},
+	"operacion": "UPDATE",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "172.16.4.1",
+	"coleccion": "col_products_reviews",
+	"documento": "6b01cfebfcb5932dfaa3ce3c",
+	"descripcion": "Reseña UPDATE vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": {
+		"_id": {
+			"$oid": "6b01cfebfcb5932dfaa3ce3c"
+		},
+		"product_id": 7,
+		"user_id": 1,
+		"rating": 5,
+		"comment": "Prueba UPDATE auditada vía GraphQL indicador 47",
+		"created_at": {
+			"$date": "2026-11-21T17:07:55.694Z"
+		}
+	},
+	"datos_despues": {
+		"_id": {
+			"$oid": "6b01cfebfcb5932dfaa3ce3c"
+		},
+		"product_id": 7,
+		"user_id": 1,
+		"rating": 5,
+		"comment": "Segunda prueba UPDATE indicador 47",
+		"created_at": {
+			"$date": "2026-11-21T17:07:55.694Z"
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b01dd2907a328d2a1b78464"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T18:04:25.47Z"
+	},
+	"operacion": "CREATE",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "172.16.4.1",
+	"coleccion": "col_products_reviews",
+	"documento": "6b01dd2907a328d2a1b78463",
+	"descripcion": "Reseña CREATE vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"product_id": 7,
+		"user_id": 1,
+		"rating": 3,
+		"comment": "Documento temporal para prueba DELETE indicador 47",
+		"created_at": {
+			"$date": "2026-11-21T18:04:25.468Z"
+		},
+		"_id": {
+			"$oid": "6b01dd2907a328d2a1b78463"
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b01dd3407a328d2a1b78465"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T18:04:36.323Z"
+	},
+	"operacion": "DELETE",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "172.16.4.1",
+	"coleccion": "col_products_reviews",
+	"documento": "6b01dd2907a328d2a1b78463",
+	"descripcion": "Reseña DELETE vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": {
+		"_id": {
+			"$oid": "6b01dd2907a328d2a1b78463"
+		},
+		"product_id": 7,
+		"user_id": 1,
+		"rating": 3,
+		"comment": "Documento temporal para prueba DELETE indicador 47",
+		"created_at": {
+			"$date": "2026-11-21T18:04:25.468Z"
+		}
+	},
+	"datos_despues": null
+},
+{
+	"_id": {
+		"$oid": "6b01ddf4dfc75c7e5ef45a7c"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T18:07:48.652Z"
+	},
+	"operacion": "READ",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "172.16.4.1",
+	"coleccion": "col_products_reviews",
+	"documento": "consulta_reviewsByProduct",
+	"descripcion": "Reseña READ vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"total": 2,
+		"product_id": 7,
+		"minRating": 4
+	}
+},
+{
+	"_id": {
+		"$oid": "6b01ecdfdfc75c7e5ef45a7d"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T19:11:27.22Z"
+	},
+	"operacion": "READ",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "172.16.4.1",
+	"coleccion": "col_products_reviews",
+	"documento": "consulta_reviewsByProduct",
+	"descripcion": "Reseña READ vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"total": 2,
+		"product_id": 7,
+		"minRating": 4
+	}
+},
+{
+	"_id": {
+		"$oid": "6b01fa31dfc75c7e5ef45a7e"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T20:08:17.105Z"
+	},
+	"operacion": "READ",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "201.114.106.214",
+	"coleccion": "col_products_reviews",
+	"documento": "consulta_allReviews",
+	"descripcion": "Reseña READ vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"total": 16
+	}
+},
+{
+	"_id": {
+		"$oid": "6b01fa90dfc75c7e5ef45a80"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T20:09:52.003Z"
+	},
+	"operacion": "CREATE",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "201.114.106.214",
+	"coleccion": "col_products_reviews",
+	"documento": "6b01fa90dfc75c7e5ef45a7f",
+	"descripcion": "Reseña CREATE vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"product_id": 7,
+		"user_id": 1,
+		"seller_id": 1,
+		"rating": 5,
+		"comment": "Prueba CREATE remoto indicador 43",
+		"created_at": {
+			"$date": "2026-11-21T20:09:52.001Z"
+		},
+		"_id": {
+			"$oid": "6b01fa90dfc75c7e5ef45a7f"
+		}
+	}
+},
+{
+	"_id": {
+		"$oid": "6b01faabdfc75c7e5ef45a81"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T20:10:19.578Z"
+	},
+	"operacion": "DELETE",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "201.114.106.214",
+	"coleccion": "col_products_reviews",
+	"documento": "6b01fa90dfc75c7e5ef45a7f",
+	"descripcion": "Reseña DELETE vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": {
+		"_id": {
+			"$oid": "6b01fa90dfc75c7e5ef45a7f"
+		},
+		"product_id": 7,
+		"user_id": 1,
+		"seller_id": 1,
+		"rating": 5,
+		"comment": "Prueba CREATE remoto indicador 43",
+		"created_at": {
+			"$date": "2026-11-21T20:09:52.001Z"
+		}
+	},
+	"datos_despues": null
+},
+{
+	"_id": {
+		"$oid": "6b01fd895a7329c73fcb1fbf"
+	},
+	"fecha_hora": {
+		"$date": "2026-11-21T20:22:33.579Z"
+	},
+	"operacion": "READ",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "172.16.4.1",
+	"coleccion": "col_products_reviews",
+	"documento": "consulta_allReviews",
+	"descripcion": "Reseña READ vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"total": 16
+	}
+},
+{
+	"_id": {
+		"$oid": "6b0eee12d404f5cfceacbe33"
+	},
+	"fecha_hora": {
+		"$date": "2026-12-01T15:56:02.837Z"
+	},
+	"operacion": "READ",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "172.16.4.1",
+	"coleccion": "col_products_reviews",
+	"documento": "consulta_allReviews",
+	"descripcion": "Reseña READ vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"total": 16
+	}
+},
+{
+	"_id": {
+		"$oid": "6b10a299ff15be77d9d3df4c"
+	},
+	"fecha_hora": {
+		"$date": "2026-12-02T22:58:33.248Z"
+	},
+	"operacion": "READ",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "172.16.4.1",
+	"coleccion": "col_products_reviews",
+	"documento": "consulta_allReviews",
+	"descripcion": "Reseña READ vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"total": 16
+	}
+},
+{
+	"_id": {
+		"$oid": "6b10a33cff15be77d9d3df4d"
+	},
+	"fecha_hora": {
+		"$date": "2026-12-02T23:01:16.55Z"
+	},
+	"operacion": "READ",
+	"usuario": "graphql_user",
+	"rol": "api",
+	"ip": "172.16.4.1",
+	"coleccion": "col_products_reviews",
+	"documento": "consulta_allReviews",
+	"descripcion": "Reseña READ vía GraphQL",
+	"estado": "éxito",
+	"datos_antes": null,
+	"datos_despues": {
+		"total": 16
+	}
+}]
+

@@ -1,0 +1,151 @@
+[{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e523e"
+	},
+	"user_id": 1,
+	"street": "Av. Juárez 101",
+	"city": "Xicotepec",
+	"state": "Puebla",
+	"zip": "73000",
+	"country": "MX",
+	"is_default": true,
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.287Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e523f"
+	},
+	"user_id": 2,
+	"street": "Calle 5 de Mayo 22",
+	"city": "Puebla",
+	"state": "Puebla",
+	"zip": "72000",
+	"country": "MX",
+	"is_default": true,
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.287Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5240"
+	},
+	"user_id": 3,
+	"street": "Reforma 45",
+	"city": "CDMX",
+	"state": "CDMX",
+	"zip": "06000",
+	"country": "MX",
+	"is_default": false,
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.287Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5241"
+	},
+	"user_id": 4,
+	"street": "Insurgentes 300",
+	"city": "CDMX",
+	"state": "CDMX",
+	"zip": "06700",
+	"country": "MX",
+	"is_default": true,
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.287Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5242"
+	},
+	"user_id": 5,
+	"street": "Zaragoza 88",
+	"city": "Monterrey",
+	"state": "NL",
+	"zip": "64000",
+	"country": "MX",
+	"is_default": true,
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.287Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5243"
+	},
+	"user_id": 6,
+	"street": "Hidalgo 12",
+	"city": "Guadalajara",
+	"state": "Jalisco",
+	"zip": "44100",
+	"country": "MX",
+	"is_default": false,
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.287Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5244"
+	},
+	"user_id": 7,
+	"street": "Morelos 7",
+	"city": "Xicotepec",
+	"state": "Puebla",
+	"zip": "73001",
+	"country": "MX",
+	"is_default": true,
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.287Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5245"
+	},
+	"user_id": 8,
+	"street": "Juárez 200",
+	"city": "Toluca",
+	"state": "Edomex",
+	"zip": "50000",
+	"country": "MX",
+	"is_default": true,
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.287Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5246"
+	},
+	"user_id": 9,
+	"street": "Allende 33",
+	"city": "Querétaro",
+	"state": "QRO",
+	"zip": "76000",
+	"country": "MX",
+	"is_default": false,
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.287Z"
+	}
+},
+{
+	"_id": {
+		"$oid": "6b00bd0114485f10c44e5247"
+	},
+	"user_id": 10,
+	"street": "Madero 55",
+	"city": "Mérida",
+	"state": "Yucatán",
+	"zip": "97000",
+	"country": "MX",
+	"is_default": true,
+	"created_at": {
+		"$date": "2026-11-20T21:34:57.287Z"
+	}
+}]
+
