@@ -15,7 +15,9 @@
 
 **[Abrir el diccionario de datos y diagrama ER](https://xluiscm.github.io/Practicas_BDN_240343/practica04/diccionario.html)**
 
-En ambos diccionarios puedes navegar el diagrama ER y consultar tablas y campos. El de Práctica 04 también permite cargar otro archivo `.sql` con **Seleccionar respaldo SQL**; se analiza localmente en el navegador y no se envía a un servidor. Su respaldo de referencia documenta 27 tablas, 225 campos y 33 claves foráneas.
+El diccionario de Práctica 04 utiliza como referencia el [respaldo depurado del 7 de diciembre de 2026](Practica04/backups/respaldo_071226.sql), con una orden y un carrito por cada uno de los cinco casos. Documenta 27 tablas, 225 campos y 33 claves foráneas; muestra la estructura y el número de registros exportados por tabla. También puedes consultar las [relaciones](https://xluiscm.github.io/Practicas_BDN_240343/practica04/relaciones.html) y el [diagrama ERE](https://xluiscm.github.io/Practicas_BDN_240343/practica04/diagrama_ere.html).
+
+En ambos diccionarios puedes navegar el diagrama ER y consultar tablas y campos. El de Práctica 04 también permite cargar otro archivo `.sql` con **Seleccionar respaldo SQL**; se analiza localmente en el navegador y no se envía a un servidor. Para abrirlo sin GitHub Pages, descarga el repositorio y abre `Practica04/diccionario/diccionario.html` en tu navegador.
 
 ## Congreso NEXT UTXJ 2026
 
