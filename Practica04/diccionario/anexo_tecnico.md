@@ -1,6 +1,6 @@
 # Anexo técnico — db_test_corregida
 
-Fuente única: respaldo_5casostotalesfinal.sql. Se documenta el DDL; se excluyen los valores de las filas.
+Fuente única: respaldo_071226.sql. Se documenta el DDL; se excluyen los valores de las filas.
 
 Inventario: 27 tablas, 225 campos y 33 claves foráneas.
 

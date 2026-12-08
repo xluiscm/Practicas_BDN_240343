@@ -5,7 +5,8 @@
 ```text
 Practica04/
 ├── backups/
-│   ├── respaldo_5casostotalesfinal.sql     # respaldo más reciente, con los cinco casos
+│   ├── respaldo_071226.sql                 # respaldo depurado más reciente, con los cinco casos
+│   ├── respaldo_5casostotalesfinal.sql     # respaldo anterior a la depuración
 │   ├── respaldo_5casostotales.sql          # respaldo anterior
 │   ├── respaldo_5casos.sql                 # respaldo anterior
 │   ├── respaldo_compra.sql                 # respaldo de compra anterior
@@ -41,11 +42,11 @@ Practica04/
 └── README.md
 ```
 
-`respaldo_5casostotalesfinal.sql` es el respaldo más reciente. El volcado terminó el 18 de noviembre de 2026 a las 23:31:17 e incluye evidencia de los cinco casos. En el Caso 4, la compra de recolección es la orden `10`; en el Caso 5, la ejecución corregida es la orden `12`. La orden `11` conserva un intento previo que se recuperó tras una ejecución interrumpida.
+`respaldo_071226.sql` es el respaldo más reciente. El volcado terminó el 7 de diciembre de 2026 a las 18:15:20 y conserva una ejecución por caso: órdenes `2`, `9`, `6`, `10` y `12`, respectivamente. Los intentos y métodos sobrantes se eliminaron; el historial de auditoría se conserva.
 
 ## Diccionario de datos y diagrama ERE
 
-La documentación se genera desde el DDL de `backups/respaldo_5casostotalesfinal.sql` y cubre 27 tablas, 225 campos y 33 claves foráneas. El [diccionario interactivo en GitHub Pages](https://xluiscm.github.io/Practicas_BDN_240343/practica04/diccionario.html) usa el mismo explorador y diagrama ER navegable que Práctica 03; también permite cargar un respaldo SQL localmente para analizar su esquema en el navegador. Consulta además las [relaciones entre tablas](https://xluiscm.github.io/Practicas_BDN_240343/practica04/relaciones.html) y el [diagrama ERE](https://xluiscm.github.io/Practicas_BDN_240343/practica04/diagrama_ere.html). Para regenerar desde la raíz del repositorio ejecuta `node Practica04/scripts/generar_diccionario_interactivo.js`; el generador actualiza `Practica04/diccionario/` y las vistas publicadas en `docs/practica04/`. Las instrucciones están en `prompt/diccionario.txt`.
+La documentación se genera desde el DDL de `backups/respaldo_071226.sql` y cubre 27 tablas, 225 campos y 33 claves foráneas. El [diccionario interactivo en GitHub Pages](https://xluiscm.github.io/Practicas_BDN_240343/practica04/diccionario.html) usa el mismo explorador y diagrama ER navegable que Práctica 03; también permite cargar un respaldo SQL localmente para analizar su esquema en el navegador. Consulta además las [relaciones entre tablas](https://xluiscm.github.io/Practicas_BDN_240343/practica04/relaciones.html) y el [diagrama ERE](https://xluiscm.github.io/Practicas_BDN_240343/practica04/diagrama_ere.html). Para regenerar desde la raíz del repositorio ejecuta `node Practica04/scripts/generar_diccionario_interactivo.js`; el generador actualiza `Practica04/diccionario/` y las vistas publicadas en `docs/practica04/`. Las instrucciones están en `prompt/diccionario.txt`.
 
 ## Caso de prueba 1
 
@@ -62,7 +63,7 @@ La simulación utiliza datos ficticios y recorre este flujo:
 
 ## Ejecución
 
-1. Para consultar los cinco casos ya registrados, restaura `backups/respaldo_5casostotalesfinal.sql` en una instancia de prueba MySQL 9.5. El respaldo incluye datos y definiciones de `db_test_corregida`; no lo restaures sobre la base de trabajo.
+1. Para consultar los cinco casos ya registrados, restaura `backups/respaldo_071226.sql` en una instancia de prueba MySQL 9.5. El respaldo incluye datos y definiciones de `db_test_corregida`; no lo restaures sobre la base de trabajo.
 2. Ejecuta `queries/visualizar_casos_prueba_1_a_5.sql` en MySQL Workbench para revisar la evidencia de cada caso.
 3. Para repetir los escenarios, restaura una copia de prueba y ejecuta la preparación y los scripts correspondientes.
 4. Como DBA, ejecuta `scripts/caso_prueba_1/01_preparar_catalogo.sql` una vez por cada restauración limpia.

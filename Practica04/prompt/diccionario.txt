@@ -6,11 +6,11 @@ Usa el mismo explorador interactivo y el mismo diagrama ER navegable de Práctic
 
 ## Fuente y ejecución
 
-Trabaja desde la raíz del repositorio. El respaldo de referencia es `Practica04/backups/respaldo_5casostotalesfinal.sql`. Acepta una ruta SQL opcional para generar una vista basada en otro dump.
+Trabaja desde la raíz del repositorio. El respaldo de referencia es `Practica04/backups/respaldo_071226.sql`. Acepta una ruta SQL opcional para generar una vista basada en otro dump.
 
 ```powershell
 node Practica04/scripts/generar_diccionario_interactivo.js
-node Practica04/scripts/generar_diccionario_interactivo.js Practica04/backups/respaldo_5casostotalesfinal.sql
+node Practica04/scripts/generar_diccionario_interactivo.js Practica04/backups/respaldo_071226.sql
 ```
 
 El generador obtiene tablas, columnas, definiciones SQL, claves primarias, índices, claves foráneas y reglas `ON DELETE`/`ON UPDATE` del DDL. Cuenta filas presentes en `INSERT` sin confundir paréntesis dentro de valores de texto. No usa un CSV anterior como fuente del esquema.

@@ -1,6 +1,6 @@
 # Diagrama ERE — Práctica 04
 
-Fuente: respaldo_5casostotalesfinal.sql. El diagrama muestra atributos PK/FK y las relaciones declaradas por el DDL de db_test_corregida.
+Fuente: respaldo_071226.sql. El diagrama muestra atributos PK/FK y las relaciones declaradas por el DDL de db_test_corregida.
 
 ```mermaid
 %% ERE generado desde las claves primarias y foráneas del respaldo final de Practica04.
